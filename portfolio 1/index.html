@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loren Bruce Ochieng — Computer Scientist</title>
+  <meta name="description" content="Portfolio of Loren Bruce Ochieng — Computer Scientist, Full-stack dev & Red-team cybersecurity." />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Optional Lottie runtime -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.10.2/lottie.min.js" defer></script>
+
+  <!-- Styles (keep your css files as provided earlier) -->
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- Canvas background & pointer (unchanged) -->
+  <div id="canvas-bg" aria-hidden="true"></div>
+  <div id="pointer" aria-hidden="true"></div>
+  <a class="skip-to-content" href="#about">Skip to content</a>
+
+  <!-- NAV -->
+  <nav class="nav" role="navigation" aria-label="Main">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">Loren<span class="accent">Bruce</span></a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Expertise</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#blog">Articles</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn small ghost" href="assets/cv/my-cv.pdf" download>Download CV</a>
+        <button id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Toggle theme">🌓</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <div class="hero-card reveal">
+          <h1 class="hero-title">Hi, I'm <span class="highlight">Loren Bruce Ochieng</span></h1>
+          <p class="hero-sub">Computer Scientist • Full-Stack Developer • Red Team Cybersecurity Specialist</p>
+
+          <div class="type-wrap" aria-hidden="true">
+            <span class="type-static">I build</span>
+            <span id="type-rotator" class="type-rotator">secure, reliable systems</span>
+          </div>
+
+          <div class="hero-ctas">
+            <a class="btn primary" href="#portfolio">View Projects</a>
+            <a class="btn outline" href="assets/cv/my-cv.pdf" download>Download CV</a>
+          </div>
+
+          <div class="meta-small" style="margin-top:14px;color:var(--muted)">
+            <span style="margin-right:12px">Kenya</span>
+            <span>•</span>
+            <span style="margin-left:12px">lorenbruce5@gmail.com</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal-delay">
+        <div id="lottie-hero" class="lottie-hero" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <svg class="hero-wave" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,120 C150,60 300,40 450,80 C600,120 750,40 900,60 C1050,80 1200,20 1200,20 L1200 120 L0 120 Z" fill="rgba(255,255,255,0.02)"></path>
+    </svg>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section container">
+    <div class="grid-2">
+      <div class="about-text reveal">
+        <h2>About Me</h2>
+        <p>
+          I'm <strong>Loren Bruce Ochieng</strong>, a Computer Scientist based in Kenya. I specialise in building full-stack web platforms, secure authentication flows, and scalable backend systems. I enjoy solving real-world problems — from payment integrations (M-Pesa) to RADIUS-based network access control and practical security testing.
+        </p>
+
+        <p>
+          My focus areas: backend reliability (Flask, Node.js), frontend polish (React & modern JS), database design (MySQL / PostgreSQL / MongoDB), and security (penetration testing, red team exercises). I value clean code, automations that save time, and systems that can be trusted under load.
+        </p>
+
+        <div class="about-actions" style="margin-top:14px">
+          <a class="btn primary" href="assets/cv/my-cv.pdf" download>Download CV</a>
+          <a class="btn ghost" href="https://wa.me/254716712245?text=Hi%20Loren%2C%20I%20found%20your%20portfolio" target="_blank">Contact on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="about-media reveal-delay">
+        <!-- keep your image; replace uploads/lucy-2.jpg with profile image later -->
+        <img src="uploads/loren.jpg" alt="Loren Bruce Ochieng" class="profile-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERTISE / SERVICES -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Expertise</h2>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <h3>Full-Stack Development</h3>
+          <p>Designing and shipping end-to-end products: frontend, APIs, databases, auth, and deployments.</p>
+        </div>
+        <div class="service-card reveal-delay">
+          <h3>Payment Integrations</h3>
+          <p>M-Pesa integrations, checkout flows, verification and reconciliation logic.</p>
+        </div>
+        <div class="service-card reveal-delay-2">
+          <h3>Network & Access Control</h3>
+          <p>RADIUS-based WiFi access systems, captive portals, and secure onboarding.</p>
+        </div>
+        <div class="service-card reveal-delay-3">
+          <h3>Cybersecurity — Red Team</h3>
+          <p>Penetration testing, vulnerability validation, and actionable hardening recommendations.</p>
+        </div>
+        <div class="service-card reveal-delay-4">
+          <h3>Data & Automation</h3>
+          <p>Scripts and tools for data ETL, analysis, and automating repetitive infrastructure tasks.</p>
+        </div>
+        <div class="service-card reveal-delay-5">
+          <h3>Mentoring & Training</h3>
+          <p>Workshops, code reviews, and mentoring for new devs and cyber trainees.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section container">
+    <h2 class="section-title reveal">Portfolio</h2>
+
+    <div class="filter-bar reveal-delay">
+      <button class="filter active" data-filter="*">All</button>
+      <button class="filter" data-filter=".gal_a">Systems</button>
+      <button class="filter" data-filter=".gal_b">Tools</button>
+      <button class="filter" data-filter=".gal_c">Research</button>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Projects: keep placeholders; swap images and links later -->
+      <div class="gallery-item reveal">
+        <img src="uploads/Dym.jpg" alt="BruceConnect WiFi Billing — placeholder">
+        <h4>BruceConnect — WiFi Billing</h4>
+        <p>Flask backend, MySQL, M-Pesa payments, RADIUS auth — production-grade captive portal.</p>
+      </div>
+
+      <div class="gallery-item reveal-delay">
+        <img src="uploads/powerBI.jpg" alt="ElectroHub Kenya — placeholder">
+        <h4>ElectroHub Kenya</h4>
+        <p>React + Node.js e-commerce platform with product categories and admin dashboard.</p>
+      </div>
+
+      <div class="gallery-item reveal-delay-2">
+        <img src="uploads/D-lscape.jpg" alt="Cyber Tools">
+        <h4>Cybersecurity Tooling</h4>
+        <p>Scripts and small utilities for reconnaissance, enumeration and reporting.</p>
+      </div>
+
+      <div class="gallery-item reveal-delay-3">
+        <img src="uploads/fin3.jpg" alt="">
+        <h4>Data Automation</h4>
+        <p>ETL scripts and dashboards to transform and visualize operational data.</p>
+      </div>
+
+      <div class="gallery-item reveal-delay-4">
+        <img src="uploads/fin2.jpg" alt="">
+        <h4>Prototype & Research</h4>
+        <p>Experimental prototypes for authentication workflows and UX testing.</p>
+      </div>
+
+      <div class="gallery-item reveal-delay-5">
+        <img src="uploads/fin1.jpg" alt="">
+        <h4>Open Source Contributions</h4>
+        <p>Libraries and examples shared on GitHub to help the community reuse solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES / BLOG -->
+  <section id="blog" class="section container">
+    <h2 class="section-title reveal">Articles & Posts</h2>
+    <div class="posts-grid">
+      <div class="post-card reveal">
+        <img src="uploads/blog-01.jpg" alt="">
+        <h3>Building a RADIUS-backed Captive Portal</h3>
+        <p>Step-by-step notes and lessons from deploying a network access billing system.</p>
+      </div>
+
+      <div class="post-card reveal-delay">
+        <img src="uploads/blog-02.jpg" alt="">
+        <h3>Integrating M-Pesa in Modern Apps</h3>
+        <p>Practical guide to payment callbacks, verification, and reconciliation in Kenya.</p>
+      </div>
+
+      <div class="post-card reveal-delay-2">
+        <img src="uploads/blog-03.jpg" alt="">
+        <h3>Hands-on Red Teaming — What I Learned</h3>
+        <p>Real findings, responsible disclosure, and practical steps to harden systems.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & SOCIAL -->
+  <footer id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Let's Connect</h2>
+
+      <div class="social-links reveal-delay">
+        <a class="social whatsapp" href="https://wa.me/254716712245" aria-label="WhatsApp">WhatsApp</a>
+        <a class="social instagram" href="https://instagram.com/lorenbruce" aria-label="Instagram">Instagram</a>
+        <a class="social linkedin" href="https://linkedin.com/in/lorenbruce" aria-label="LinkedIn">LinkedIn</a>
+        <a class="social email" href="mailto:lorenbruce5@gmail.com" aria-label="Email">Email</a>
+        <a class="social twitter" href="https://twitter.com/lorenbruce" aria-label="Twitter">Twitter</a>
+        <a class="social github" href="https://github.com/lorenbruce" aria-label="GitHub">GitHub</a>
+      </div>
+
+      <div class="contact-form reveal-delay-2">
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <input name="name" placeholder="Your name" required>
+            <input name="email" type="email" placeholder="Your email" required>
+          </div>
+          <textarea name="message" rows="4" placeholder="Message"></textarea>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Send Message</button>
+            <button class="btn ghost" type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+
+      <p class="footer-copy muted">© 2025 Loren Bruce Ochieng — Computer Scientist</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+
+  <!-- Scripts — keep your JS files as before -->
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

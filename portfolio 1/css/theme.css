@@ -1,0 +1,28 @@
+:root {
+    /* Color palette */
+    --bg-dark: #0d1117;
+    --bg-light: #f4f4f4;
+    --primary: #0ff;
+    --primary-dark: #00cccc;
+    --accent: #ff007f;
+    --text-light: #ffffff;
+    --text-dark: #111111;
+    --muted: #999999;
+
+    /* Fonts */
+    --font-sans: 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    /* Transitions */
+    --transition: all 0.3s ease;
+}
+
+body.dark {
+    background: var(--bg-dark);
+    color: var(--text-light);
+}
+
+body.light {
+    background: var(--bg-light);
+    color: var(--text-dark);
+}
